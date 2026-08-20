@@ -2,12 +2,8 @@
 node_modules/
 .pnpm-store/
 
-# Build & Dist outputs
-dist/
-build/
+# Cache & Environment
 .cache/
-
-# Environment & Logs
 .env
 .env.local
 .env.*.local
