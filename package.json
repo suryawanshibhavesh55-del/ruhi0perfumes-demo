@@ -4,6 +4,6 @@
   "private": true,
   "description": "RUHI PERFUMES — Premium Luxury Fragrance Website",
   "scripts": {
-    "start": "powershell -ExecutionPolicy Bypass -File ./server.ps1"
+    "build": "echo 'Static site deployment'"
   }
 }
